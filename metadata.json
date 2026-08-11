@@ -1,0 +1,7 @@
+{
+  "name": "NextGen Trip Planner",
+  "description": "AI-powered intelligent travel planning platform with voice assistant, smart budget optimizer, itinerary generator, and AR previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
